@@ -4,6 +4,7 @@ export const routes = {
   dashboard: "/dashboard",
   clients: "/dashboard/clientes",
   newClient: "/dashboard/clientes/nuevo",
+  chat: "/dashboard/chat",
   projects: "/dashboard/proyectos",
   newProject: "/dashboard/proyectos/nuevo",
   quotations: "/dashboard/cotizaciones",
@@ -19,6 +20,10 @@ export const dashboardNavItems = [
   {
     label: "Clientes",
     href: routes.clients,
+  },
+  {
+    label: "Workspace IA",
+    href: "/dashboard/chat",
   },
   {
     label: "Proyectos",
@@ -51,4 +56,6 @@ export const projectRoutes = {
     `/dashboard/proyectos/${projectId}/secciones/${roomId}/materiales`,
   roomQuotation: (projectId: string, roomId: string) =>
     `/dashboard/proyectos/${projectId}/secciones/${roomId}/cotizacion`,
+  roomTour360: (projectId: string, roomId: string) =>
+  `/dashboard/proyectos/${projectId}/secciones/${roomId}/tour-360`,
 };

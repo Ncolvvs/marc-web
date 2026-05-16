@@ -56,6 +56,13 @@ export function RoomDetailCard({ room }: RoomDetailCardProps) {
           </Link>
 
           <Link
+            href={projectRoutes.roomTour360(room.projectId, room.id)}
+            className="rounded-2xl border border-[#1E1F23] px-5 py-3 text-center text-sm text-[#A1A1AA] transition hover:text-white"
+          >
+            Ver tour 360
+          </Link>
+
+          <Link
             href={projectRoutes.roomMaterials(room.projectId, room.id)}
             className="rounded-2xl border border-[#1E1F23] px-5 py-3 text-center text-sm text-[#A1A1AA] transition hover:text-white"
           >
